@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\app",
+    "\\app\\api",
+    "\\app\\api\\v1",
+    "\\app\\core",
+    "\\app\\crud",
+    "\\app\\db",
+    "\\app\\deps",
+    "\\app\\models",
+    "\\venv"
+  ],
+  "SelectedNode": "\\app\\api\\v1\\productos.py",
+  "PreviewInSolutionExplorer": false
+}

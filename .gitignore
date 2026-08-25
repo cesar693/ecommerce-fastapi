@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.vscode/
+migrar_datos_a_cloud.py
